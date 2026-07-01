@@ -1,4 +1,4 @@
-# Celestial Circuitry - Space Explorer Edition
+# ExoVision AI - Space Explorer Edition
 # A user-friendly, space-themed exoplanet discovery platform
 
 import streamlit as st
@@ -24,7 +24,7 @@ from models.train_models import ExoplanetClassifier
 
 # Configure the page
 st.set_page_config(
-    page_title="🌌 Celestial Circuitry - Space Explorer",
+    page_title="🌌 ExoVision AI - Space Explorer",
     page_icon="🚀",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -410,7 +410,7 @@ class SpaceExplorerApp:
         """Render the main space-themed header"""
         st.markdown(self.create_starfield(), unsafe_allow_html=True)
         
-        st.markdown('<h1 class="space-header">🌌 Celestial Circuitry</h1>', unsafe_allow_html=True)
+        st.markdown('<h1 class="space-header">🌌 ExoVision AI</h1>', unsafe_allow_html=True)
         st.markdown('<div class="space-subtitle">🚀 Your Personal Space Explorer for Discovering New Worlds</div>', unsafe_allow_html=True)
         
         # Mission briefing

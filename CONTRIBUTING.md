@@ -1,11 +1,11 @@
-# 🤝 Contributing to Celestial Circuitry AI
+# 🤝 Contributing to ExoVision AI
 
-Thank you for your interest in contributing to Celestial Circuitry AI! We welcome contributions from the community and are excited to work with you.
+Thank you for your interest in contributing to ExoVision AI! We welcome contributions from the community and are excited to work with you.
 
 ## 🌟 How to Contribute
 
 ### 🐛 Bug Reports
-- Use the [GitHub Issues](https://github.com/Ayushkr-iitm/celestial-circuitry-ai/issues) page
+- Use the [GitHub Issues](https://github.com/Ayushkr-iitm/exovision-ai/issues) page
 - Include detailed steps to reproduce the bug
 - Provide system information (OS, Python version, etc.)
 - Include error messages and screenshots if applicable
@@ -33,8 +33,8 @@ Thank you for your interest in contributing to Celestial Circuitry AI! We welcom
 ### Setup Steps
 1. **Fork and clone the repository**
    ```bash
-   git clone https://github.com/Ayushkr-iit/celestial-circuitry-ai.git
-   cd celestial-circuitry-ai
+   git clone https://github.com/Ayushkr-iit/exovision-ai.git
+   cd exovision-ai
    ```
 
 2. **Create a virtual environment**
@@ -247,7 +247,7 @@ We track contributions in:
 
 ## 🙏 Thank You
 
-Thank you for contributing to Celestial Circuitry AI! Your contributions help advance exoplanet discovery and make space exploration more accessible to everyone.
+Thank you for contributing to ExoVision AI! Your contributions help advance exoplanet discovery and make space exploration more accessible to everyone.
 
 ---
 

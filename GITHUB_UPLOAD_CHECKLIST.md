@@ -1,4 +1,4 @@
-# ✅ GitHub Upload Checklist - Celestial Circuitry AI
+# ✅ GitHub Upload Checklist - ExoVision AI
 
 ## 🚀 Pre-Upload Checklist
 
@@ -38,13 +38,13 @@ git init
 git add .
 
 # Initial commit
-git commit -m "Initial commit: Celestial Circuitry AI - Exoplanet Discovery Platform"
+git commit -m "Initial commit: ExoVision AI - Exoplanet Discovery Platform"
 ```
 
 ### 2. Create GitHub Repository
 1. Go to [GitHub](https://github.com)
 2. Click "New Repository"
-3. Name: `celestial-circuitry-ai`
+3. Name: `exovision-ai`
 4. Description: "Quantum-Powered AI for Exoplanet Discovery and Cosmic Intelligence Analysis"
 5. Set to Public
 6. Don't initialize with README (we have one)
@@ -53,7 +53,7 @@ git commit -m "Initial commit: Celestial Circuitry AI - Exoplanet Discovery Plat
 ### 3. Connect and Push
 ```bash
 # Add remote origin
-git remote add origin https://github.com/yourusername/celestial-circuitry-ai.git
+git remote add origin https://github.com/yourusername/exovision-ai.git
 
 # Push to GitHub
 git push -u origin main
@@ -61,7 +61,7 @@ git push -u origin main
 
 ### 4. Configure Repository Settings
 - [ ] **Description**: "Quantum-Powered AI for Exoplanet Discovery and Cosmic Intelligence Analysis"
-- [ ] **Topics**: `exoplanet`, `astronomy`, `machine-learning`, `ai`, `streamlit`, `tensorflow`, `xgboost`, `space`, `cosmos`, `light-curve`, `transit`, `nasa`, `tess`, `kepler`
+- [ ] **Topics**: `exoplanet`, `astronomy`, `machine-learning`, `ai`, `streamlit`, `tensorflow`, `xgboost`, `space`, `cosmos`, `light-curve`, `transit`, `isro`, `tess`, `kepler`
 - [ ] **Website**: `http://localhost:8501` (for local development)
 - [ ] **Issues**: Enabled
 - [ ] **Discussions**: Enabled
@@ -126,8 +126,8 @@ git push -u origin main
 ### Local Development
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/celestial-circuitry-ai.git
-cd celestial-circuitry-ai
+git clone https://github.com/yourusername/exovision-ai.git
+cd exovision-ai
 
 # Install dependencies
 pip install -r requirements.txt
@@ -187,8 +187,8 @@ streamlit run app.py
 ## 📞 Support
 
 ### Getting Help
-- **GitHub Issues**: [Create an issue](https://github.com/yourusername/celestial-circuitry-ai/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/celestial-circuitry-ai/discussions)
+- **GitHub Issues**: [Create an issue](https://github.com/yourusername/exovision-ai/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/yourusername/exovision-ai/discussions)
 - **Email**: your.email@example.com
 
 ### Contributing
@@ -201,4 +201,4 @@ streamlit run app.py
 
 **Ready for GitHub Upload!** 🚀✨
 
-**Your Celestial Circuitry AI project is now complete and ready for GitHub upload!**
+**Your ExoVision AI project is now complete and ready for GitHub upload!**

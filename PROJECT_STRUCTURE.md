@@ -1,7 +1,7 @@
-# 📁 Celestial Circuitry AI - Project Structure
+# 📁 ExoVision AI - Project Structure
 
 ```
-celestial-circuitry-ai/
+exovision-ai/
 ├── 📄 README.md                    # Main project documentation
 ├── 📄 LICENSE                      # MIT License
 ├── 📄 CONTRIBUTING.md              # Contribution guidelines
@@ -85,8 +85,8 @@ celestial-circuitry-ai/
 
 1. **Clone Repository**
    ```bash
-   git clone https://github.com/yourusername/celestial-circuitry-ai.git
-   cd celestial-circuitry-ai
+   git clone https://github.com/yourusername/exovision-ai.git
+   cd exovision-ai
    ```
 
 2. **Install Dependencies**
@@ -149,8 +149,8 @@ streamlit run app.py
 ### Production
 ```bash
 # Docker
-docker build -t celestial-circuitry-ai .
-docker run -p 8501:8501 celestial-circuitry-ai
+docker build -t exovision-ai .
+docker run -p 8501:8501 exovision-ai
 
 # Cloud
 # See DEPLOYMENT.md for detailed instructions
@@ -177,8 +177,8 @@ docker run -p 8501:8501 celestial-circuitry-ai
 
 ## 📞 Support
 
-- **GitHub Issues**: [Create an issue](https://github.com/yourusername/celestial-circuitry-ai/issues)
-- **Documentation**: [Read the docs](https://github.com/yourusername/celestial-circuitry-ai#readme)
+- **GitHub Issues**: [Create an issue](https://github.com/yourusername/exovision-ai/issues)
+- **Documentation**: [Read the docs](https://github.com/yourusername/exovision-ai#readme)
 - **Email**: your.email@example.com
 
 ---

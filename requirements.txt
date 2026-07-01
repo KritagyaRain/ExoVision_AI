@@ -1,4 +1,4 @@
-# CELESTIAL CIRCUITRY - MINIMAL WORKING REQUIREMENTS
+# EXOVISION AI - MINIMAL WORKING REQUIREMENTS
 pandas
 numpy==1.23.5  # Specific version compatible with TensorFlow
 scikit-learn

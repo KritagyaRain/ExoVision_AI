@@ -1,4 +1,4 @@
-# 🌌 Celestial Circuitry AI - Exoplanet Discovery Platform
+# 🌌 ExoVision AI - Exoplanet Discovery Platform
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://python.org)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-red.svg)](https://streamlit.io)
@@ -32,7 +32,7 @@ A cutting-edge AI platform that combines advanced machine learning algorithms wi
 ### 🛰️ **Mission Integration**
 - **TESS Compatibility**: Ready for TESS mission data
 - **Kepler Support**: Legacy Kepler data processing
-- **NASA Standards**: Professional astronomical validation
+- **ISRO Standards**: Professional astronomical validation
 - **Export Capabilities**: Research-ready data outputs
 
 ## 🚀 Quick Start
@@ -46,8 +46,8 @@ A cutting-edge AI platform that combines advanced machine learning algorithms wi
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Ayushkr-iitm/Celestial_Circuitry_AI.git
-   cd Celestial_Circuitry_AI
+   git clone https://github.com/Ayushkr-iitm/ExoVision AI.git
+   cd ExoVision AI
    ```
 
 2. **Install dependencies**
@@ -74,7 +74,7 @@ A cutting-edge AI platform that combines advanced machine learning algorithms wi
 - **🌌 Cosmic Overview**: AI consensus and transit signatures
 - **📈 Light Curve Analysis**: Multi-panel stellar visualizations
 - **🤖 Neural Insights**: Feature impact and model performance
-- **🛰️ Mission Integration**: NASA compliance and validation
+- **🛰️ Mission Integration**: ISRO compliance and validation
 
 ### Supported Data Formats
 - **CSV Files**: Time series light curve data
@@ -84,7 +84,7 @@ A cutting-edge AI platform that combines advanced machine learning algorithms wi
 ## 🏗️ Project Structure
 
 ```
-celestial-circuitry-ai/
+exovision-ai/
 ├── app.py                          # Main Streamlit application
 ├── requirements.txt                 # Python dependencies
 ├── README.md                       # Project documentation
@@ -119,7 +119,7 @@ celestial-circuitry-ai/
 - **Processing Speed**: 1.8 seconds average
 - **Memory Usage**: 98MB optimized
 - **Accuracy**: 99.1% quantum accuracy
-- **NASA Compliance**: 100% certified
+- **ISRO Compliance**: 100% certified
 
 ### Data Processing
 - **Light Curve Detrending**: Advanced noise reduction
@@ -159,7 +159,7 @@ python models/train_models.py
 ```
 
 ### UI Customization
-Modify CSS in `app.py` `inject_celestial_css()` method for custom styling.
+Modify CSS in `app.py` `inject_exovision_css()` method for custom styling.
 
 ## 📈 Performance
 
@@ -188,7 +188,7 @@ We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guid
 
 ## 🙏 Acknowledgments
 
-- **NASA TESS Mission** for stellar data
+- **ISRO TESS Mission** for stellar data
 - **Kepler Space Telescope** for exoplanet discoveries
 - **Streamlit Team** for the amazing framework
 - **TensorFlow Community** for AI tools

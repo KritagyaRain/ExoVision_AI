@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Celestial Circuitry AI - Setup Script
+ExoVision AI - Setup Script
 Quantum-Powered Exoplanet Discovery Platform
 """
 
@@ -18,18 +18,18 @@ def read_requirements():
         return [line.strip() for line in fh if line.strip() and not line.startswith("#")]
 
 setup(
-    name="celestial-circuitry-ai",
+    name="exovision-ai",
     version="1.0.0",
     author="Your Name",
     author_email="your.email@example.com",
     description="Quantum-Powered AI for Exoplanet Discovery and Cosmic Intelligence Analysis",
     long_description=read_readme(),
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/celestial-circuitry-ai",
+    url="https://github.com/yourusername/exovision-ai",
     project_urls={
-        "Bug Reports": "https://github.com/yourusername/celestial-circuitry-ai/issues",
-        "Source": "https://github.com/yourusername/celestial-circuitry-ai",
-        "Documentation": "https://github.com/yourusername/celestial-circuitry-ai#readme",
+        "Bug Reports": "https://github.com/yourusername/exovision-ai/issues",
+        "Source": "https://github.com/yourusername/exovision-ai",
+        "Documentation": "https://github.com/yourusername/exovision-ai#readme",
     },
     packages=find_packages(),
     classifiers=[
@@ -65,7 +65,7 @@ setup(
     },
     entry_points={
         "console_scripts": [
-            "celestial-circuitry=app:main",
+            "exovision-ai=app:main",
         ],
     },
     include_package_data=True,
@@ -84,7 +84,7 @@ setup(
         "cosmos",
         "light-curve",
         "transit",
-        "nasa",
+        "isro",
         "tess",
         "kepler",
     ],

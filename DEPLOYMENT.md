@@ -1,6 +1,6 @@
-# 🚀 Deployment Guide - Celestial Circuitry AI
+# 🚀 Deployment Guide - ExoVision AI
 
-This guide covers various deployment options for the Celestial Circuitry AI platform.
+This guide covers various deployment options for the ExoVision AI platform.
 
 ## 📋 Prerequisites
 
@@ -14,8 +14,8 @@ This guide covers various deployment options for the Celestial Circuitry AI plat
 ### Quick Start
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/celestial-circuitry-ai.git
-cd celestial-circuitry-ai
+git clone https://github.com/yourusername/exovision-ai.git
+cd exovision-ai
 
 # Create virtual environment
 python -m venv venv
@@ -43,7 +43,7 @@ streamlit run app.py --server.address 0.0.0.0
 
 1. **Create Heroku App**
    ```bash
-   heroku create celestial-circuitry-ai
+   heroku create exovision-ai
    ```
 
 2. **Create Procfile**
@@ -101,17 +101,17 @@ CMD ["streamlit", "run", "app.py", "--server.port=8501", "--server.address=0.0.0
 ### Build and Run
 ```bash
 # Build image
-docker build -t celestial-circuitry-ai .
+docker build -t exovision-ai .
 
 # Run container
-docker run -p 8501:8501 celestial-circuitry-ai
+docker run -p 8501:8501 exovision-ai
 ```
 
 ### Docker Compose
 ```yaml
 version: '3.8'
 services:
-  celestial-circuitry-ai:
+  exovision-ai:
     build: .
     ports:
       - "8501:8501"
@@ -147,19 +147,19 @@ server {
 
 ### Systemd Service
 
-Create `/etc/systemd/system/celestial-circuitry-ai.service`:
+Create `/etc/systemd/system/exovision-ai.service`:
 
 ```ini
 [Unit]
-Description=Celestial Circuitry AI
+Description=ExoVision AI
 After=network.target
 
 [Service]
 Type=simple
 User=www-data
-WorkingDirectory=/path/to/celestial-circuitry-ai
-Environment=PATH=/path/to/celestial-circuitry-ai/venv/bin
-ExecStart=/path/to/celestial-circuitry-ai/venv/bin/streamlit run app.py
+WorkingDirectory=/path/to/exovision-ai
+Environment=PATH=/path/to/exovision-ai/venv/bin
+ExecStart=/path/to/exovision-ai/venv/bin/streamlit run app.py
 Restart=always
 
 [Install]
@@ -168,8 +168,8 @@ WantedBy=multi-user.target
 
 Enable and start:
 ```bash
-sudo systemctl enable celestial-circuitry-ai
-sudo systemctl start celestial-circuitry-ai
+sudo systemctl enable exovision-ai
+sudo systemctl start exovision-ai
 ```
 
 ## 🔧 Environment Configuration
@@ -184,9 +184,9 @@ STREAMLIT_SERVER_HEADLESS=true
 STREAMLIT_BROWSER_GATHER_USAGE_STATS=false
 
 # Application Configuration
-CELESTIAL_DEBUG=false
-CELESTIAL_LOG_LEVEL=INFO
-CELESTIAL_MAX_UPLOAD_SIZE=100MB
+EXOVISION_DEBUG=false
+EXOVISION_LOG_LEVEL=INFO
+EXOVISION_MAX_UPLOAD_SIZE=100MB
 ```
 
 ### Development Environment Variables
@@ -199,9 +199,9 @@ STREAMLIT_SERVER_HEADLESS=false
 STREAMLIT_BROWSER_GATHER_USAGE_STATS=true
 
 # Application Configuration
-CELESTIAL_DEBUG=true
-CELESTIAL_LOG_LEVEL=DEBUG
-CELESTIAL_MAX_UPLOAD_SIZE=50MB
+EXOVISION_DEBUG=true
+EXOVISION_LOG_LEVEL=DEBUG
+EXOVISION_MAX_UPLOAD_SIZE=50MB
 ```
 
 ## 📊 Monitoring and Logging
@@ -215,10 +215,10 @@ import os
 
 # Configure logging
 logging.basicConfig(
-    level=os.getenv('CELESTIAL_LOG_LEVEL', 'INFO'),
+    level=os.getenv('EXOVISION_LOG_LEVEL', 'INFO'),
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
     handlers=[
-        logging.FileHandler('celestial.log'),
+        logging.FileHandler('exovision.log'),
         logging.StreamHandler()
     ]
 )
@@ -260,7 +260,7 @@ import streamlit as st
 
 # Security headers
 st.set_page_config(
-    page_title="Celestial Circuitry AI",
+    page_title="ExoVision AI",
     page_icon="🚀",
     layout="wide",
     initial_sidebar_state="collapsed"
@@ -317,8 +317,8 @@ flake8 .
 black --check .
 
 # Test deployment locally
-docker build -t test-celestial .
-docker run -p 8501:8501 test-celestial
+docker build -t test-exovision .
+docker run -p 8501:8501 test-exovision
 ```
 
 ### Production Testing
@@ -400,8 +400,8 @@ jobs:
 
 ```bash
 # Enable debug logging
-export CELESTIAL_DEBUG=true
-export CELESTIAL_LOG_LEVEL=DEBUG
+export EXOVISION_DEBUG=true
+export EXOVISION_LOG_LEVEL=DEBUG
 
 # Run with debug
 streamlit run app.py --logger.level=debug
@@ -410,8 +410,8 @@ streamlit run app.py --logger.level=debug
 ## 📞 Support
 
 For deployment issues:
-- GitHub Issues: [Create an issue](https://github.com/yourusername/celestial-circuitry-ai/issues)
-- Documentation: [Read the docs](https://github.com/yourusername/celestial-circuitry-ai#readme)
+- GitHub Issues: [Create an issue](https://github.com/yourusername/exovision-ai/issues)
+- Documentation: [Read the docs](https://github.com/yourusername/exovision-ai#readme)
 - Email: your.email@example.com
 
 ---

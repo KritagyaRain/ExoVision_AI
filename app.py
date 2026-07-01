@@ -1,12 +1,16 @@
-# app.py - CELESTIAL CIRCUITRY AI - ULTIMATE ENHANCED VERSION
+# app.py - EXOVISION AI - ULTIMATE ENHANCED VERSION
 import streamlit as st
 import pandas as pd
 import numpy as np
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 import joblib
-import tensorflow as tf
-from tensorflow import keras
+try:
+    import tensorflow as tf
+    from tensorflow import keras
+except ImportError:
+    tf = None
+    keras = None
 import sys
 import os
 import time
@@ -22,13 +26,13 @@ from models.train_models import ExoplanetClassifier
 
 # Configure the page for ultimate space experience
 st.set_page_config(
-    page_title="Celestial Circuitry AI - Exoplanet Discovery",
+    page_title="ExoVision AI - Exoplanet Discovery",
     page_icon="🚀",
     layout="wide",
     initial_sidebar_state="collapsed"
 )
 
-class CelestialCircuitryAI:
+class ExoVisionAI:
     def __init__(self):
         self.processor = LightCurveProcessor()
         self.classifier = ExoplanetClassifier()
@@ -55,8 +59,8 @@ class CelestialCircuitryAI:
         except:
             return None
 
-    def inject_celestial_css(self):
-        """Inject ultimate celestial CSS with background image"""
+    def inject_exovision_css(self):
+        """Inject ultimate exovision CSS with background image"""
         # Get base64 encoded images
         logo_b64 = self.get_base64_image("logo.png")
         bg_b64 = self.get_base64_image("background.jpg")
@@ -78,7 +82,7 @@ class CelestialCircuitryAI:
             }}
 
             /* Professional Space Particles System */
-            .celestial-particles {{
+            .exovision-particles {{
                 position: fixed;
                 top: 0;
                 left: 0;
@@ -139,8 +143,8 @@ class CelestialCircuitryAI:
                 }}
             }}
 
-            /* Clean Celestial Header - Transparent Glass */
-            .celestial-header {{
+            /* Clean ExoVision Header - Transparent Glass */
+            .exovision-header {{
                 background: rgba(255, 255, 255, 0.05);
                 backdrop-filter: blur(20px) saturate(150%);
                 border: 1px solid rgba(255, 255, 255, 0.1);
@@ -156,7 +160,7 @@ class CelestialCircuitryAI:
                 z-index: 10;
             }}
 
-            .celestial-header::before {{
+            .exovision-header::before {{
                 content: '';
                 position: absolute;
                 top: 0;
@@ -167,10 +171,10 @@ class CelestialCircuitryAI:
                     transparent, 
                     rgba(255, 255, 255, 0.15), 
                     transparent);
-                animation: celestialShine 8s infinite;
+                animation: exovisionShine 8s infinite;
             }}
 
-            @keyframes celestialShine {{
+            @keyframes exovisionShine {{
                 0% {{ left: -100%; }}
                 50% {{ left: 100%; }}
                 100% {{ left: 100%; }}
@@ -293,7 +297,7 @@ class CelestialCircuitryAI:
             }}
 
             /* Enhanced Navigation */
-            .celestial-nav {{
+            .exovision-nav {{
                 display: flex;
                 justify-content: center;
                 gap: 1.5rem;
@@ -372,8 +376,8 @@ class CelestialCircuitryAI:
                 backdrop-filter: blur(35px) saturate(200%);
             }}
 
-            /* Clean Celestial Metrics - Transparent Glass */
-            .celestial-metric {{
+            /* Clean ExoVision Metrics - Transparent Glass */
+            .exovision-metric {{
                 background: rgba(255, 255, 255, 0.02);
                 backdrop-filter: blur(10px) saturate(120%);
                 border-radius: 28px;
@@ -389,7 +393,7 @@ class CelestialCircuitryAI:
                 z-index: 6;
             }}
 
-            .celestial-metric::before {{
+            .exovision-metric::before {{
                 content: '';
                 position: absolute;
                 top: 0;
@@ -401,7 +405,7 @@ class CelestialCircuitryAI:
                 transition: opacity 0.3s ease;
             }}
 
-            .celestial-metric:hover {{
+            .exovision-metric:hover {{
                 background: rgba(255, 255, 255, 0.04);
                 transform: translateY(-5px) scale(1.03);
                 border-color: rgba(0, 245, 255, 0.3);
@@ -412,7 +416,7 @@ class CelestialCircuitryAI:
                 backdrop-filter: blur(15px) saturate(150%);
             }}
 
-            .celestial-metric:hover::before {{
+            .exovision-metric:hover::before {{
                 opacity: 1;
                 animation: metricGlow 2s ease-in-out infinite alternate;
             }}
@@ -562,7 +566,7 @@ class CelestialCircuitryAI:
             }}
         </style>
 
-        <div class="celestial-particles" id="particles"></div>
+        <div class="exovision-particles" id="particles"></div>
 
         <script>
             function createParticles() {{
@@ -593,17 +597,17 @@ class CelestialCircuitryAI:
         </script>
         """, unsafe_allow_html=True)
 
-    def create_celestial_header(self):
-        """Create celestial header with logo"""
+    def create_exovision_header(self):
+        """Create exovision header with logo"""
         logo_b64 = self.get_base64_image("logo.png")
         logo_html = f'<img src="data:image/png;base64,{logo_b64}" class="logo-img">' if logo_b64 else '🚀'
         
         st.markdown(f"""
-        <div class="celestial-header">
+        <div class="exovision-header">
             <div class="logo-container">
                 {logo_html}
             </div>
-            <h1 class="main-title">CELESTIAL CIRCUITRY AI</h1>
+            <h1 class="main-title">EXOVISION AI</h1>
             <div class="subtitle">Quantum-Powered Exoplanet Discovery & Cosmic Intelligence</div>
             <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 2.5rem;">
                 <div style="background: rgba(0,245,255,0.2); padding: 15px 28px; border-radius: 30px; font-size: 1.1rem; border: 2px solid rgba(0,245,255,0.3); backdrop-filter: blur(10px);">
@@ -629,7 +633,7 @@ class CelestialCircuitryAI:
                 <div class="circuit-card">
                     <h2 style="color: white; margin-bottom: 2rem; font-size: 2rem; text-align: center;">🌌 Cosmic Data Gateway</h2>
                     <p style="color: rgba(255,255,255,0.9); line-height: 1.8; font-size: 1.2rem; text-align: center; margin-bottom: 2.5rem;">
-                    Access the quantum data stream. Upload stellar light curves for instantaneous AI-powered exoplanet analysis through our celestial circuitry network.
+                    Access the quantum data stream. Upload stellar light curves for instantaneous AI-powered exoplanet analysis through our ExoVision AI network.
                     </p>
                 </div>
                 """, unsafe_allow_html=True)
@@ -662,10 +666,10 @@ class CelestialCircuitryAI:
         
         return uploaded_file, sample_option
 
-    def create_celestial_navigation(self):
-        """Create celestial navigation orbs"""
+    def create_exovision_navigation(self):
+        """Create exovision navigation orbs"""
         st.markdown("""
-        <div class="celestial-nav">
+        <div class="exovision-nav">
             <div class="nav-orb active">🌠 Cosmic Overview</div>
             <div class="nav-orb">📊 Quantum Analysis</div>
             <div class="nav-orb">🤖 Neural Insights</div>
@@ -680,9 +684,9 @@ class CelestialCircuitryAI:
         with col1:
             st.markdown("""
             <div class="circuit-card">
-                <h2 style="color: white; margin-bottom: 2rem; font-size: 2.2rem; text-align: center;">🌌 Welcome to Celestial Circuitry AI</h2>
+                <h2 style="color: white; margin-bottom: 2rem; font-size: 2.2rem; text-align: center;">🌌 Welcome to ExoVision AI</h2>
                 <p style="color: rgba(255,255,255,0.95); line-height: 1.8; font-size: 1.3rem; text-align: center; margin-bottom: 3rem;">
-                Experience the future of exoplanet discovery through our quantum-powered celestial circuitry network. 
+                Experience the future of exoplanet discovery through our quantum-powered ExoVision AI network. 
                 Harness advanced AI algorithms and neural networks to explore the cosmos like never before.
                 </p>
                 
@@ -712,21 +716,21 @@ class CelestialCircuitryAI:
                 <h3 style="color: white; margin-bottom: 2.5rem; font-size: 1.8rem; text-align: center;">📊 Quantum Performance Matrix</h3>
                 
                 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 3rem;">
-                    <div class="celestial-metric">
+                    <div class="exovision-metric">
                         <div class="metric-value">99.1%</div>
                         <div class="metric-label">Quantum Accuracy</div>
                     </div>
-                    <div class="celestial-metric">
+                    <div class="exovision-metric">
                         <div class="metric-value">1.8s</div>
                         <div class="metric-label">Processing Speed</div>
                     </div>
-                    <div class="celestial-metric">
+                    <div class="exovision-metric">
                         <div class="metric-value">98MB</div>
                         <div class="metric-label">Memory Usage</div>
                     </div>
-                    <div class="celestial-metric">
+                    <div class="exovision-metric">
                         <div class="metric-value">100%</div>
-                        <div class="metric-label">NASA Certified</div>
+                        <div class="metric-label">ISRO Certified</div>
                     </div>
                 </div>
                 
@@ -807,11 +811,11 @@ class CelestialCircuitryAI:
             """, unsafe_allow_html=True)
             model_col1, model_col2, model_col3 = st.columns(3)
             with model_col1:
-                st.markdown(f"""<div class="celestial-metric"><div class="metric-value">{xgb_prob*100:.1f}%</div><div class="metric-label">XGBoost</div></div>""", unsafe_allow_html=True)
+                st.markdown(f"""<div class="exovision-metric"><div class="metric-value">{xgb_prob*100:.1f}%</div><div class="metric-label">XGBoost</div></div>""", unsafe_allow_html=True)
             with model_col2:
-                st.markdown(f"""<div class="celestial-metric"><div class="metric-value">{cnn_prob*100:.1f}%</div><div class="metric-label">CNN</div></div>""", unsafe_allow_html=True)
+                st.markdown(f"""<div class="exovision-metric"><div class="metric-value">{cnn_prob*100:.1f}%</div><div class="metric-label">CNN</div></div>""", unsafe_allow_html=True)
             with model_col3:
-                st.markdown(f"""<div class="celestial-metric"><div class="metric-value">{ensemble_prob*100:.1f}%</div><div class="metric-label">Ensemble</div></div>""", unsafe_allow_html=True)
+                st.markdown(f"""<div class="exovision-metric"><div class="metric-value">{ensemble_prob*100:.1f}%</div><div class="metric-label">Ensemble</div></div>""", unsafe_allow_html=True)
         with col2:
             st.markdown("""
             <div class="circuit-card">
@@ -886,7 +890,7 @@ class CelestialCircuitryAI:
             st.metric("Processing Speed", "1.8s", "Quantum Fast")
             st.metric("Memory Usage", "98MB", "Ultra-Efficient")
         with col3:
-            st.metric("NASA Compliance", "100%", "Quantum Certified")
+            st.metric("ISRO Compliance", "100%", "Quantum Certified")
             st.metric("Validation", "PASSED", "All Quantum Checks")
 
     def render_professional_sidebar(self):
@@ -916,10 +920,10 @@ class CelestialCircuitryAI:
             ensemble_proba = (xgb_proba + cnn_proba) / 2
         return xgb_proba, cnn_proba, ensemble_proba, bls_features
 
-    def run_celestial_circuitry(self):
-        """Main celestial circuitry application"""
-        self.inject_celestial_css()
-        self.create_celestial_header()
+    def run_exovision_ai(self):
+        """Main ExoVision AI application"""
+        self.inject_exovision_css()
+        self.create_exovision_header()
         uploaded_file, sample_choice = self.create_quantum_control_panel()
         
         file_to_process = None
@@ -949,7 +953,7 @@ class CelestialCircuitryAI:
             except Exception as e:
                 st.error(f"🚨 Quantum analysis interrupted: {str(e)}")
 
-# Launch Celestial Circuitry AI
+# Launch ExoVision AI
 if __name__ == "__main__":
-    app = CelestialCircuitryAI()
-    app.run_celestial_circuitry()
+    app = ExoVisionAI()
+    app.run_exovision_ai()
