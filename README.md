@@ -46,7 +46,7 @@ A cutting-edge AI platform that combines advanced machine learning algorithms wi
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Ayushkr-iitm/ExoVision AI.git
+   git clone https://github.com/KritagyaRain/ExoVision_AI.git
    cd ExoVision AI
    ```
 
